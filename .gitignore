@@ -1,0 +1,10 @@
+# 构建产物 / 本地数据
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.log
+*.wav
+mic_default_backup.json
+.env
