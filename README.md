@@ -134,7 +134,6 @@ python src/g10s_voice.py --test --hold 4   # 自检：模拟按一次快捷键
 - 单文件 exe 放在带特殊 ACL 的目录（例如某些同步盘/沙箱工作区，含 `Everyone:(CI)(DENY)(DC)`）里
   双击会报 `Could not create temporary directory`，换个目录即可
 - 遥控器麦克风是近场麦，离嘴超过 40cm 识别率明显下降
-- 微信输入法（WeType）的语音面板在这台机器上不采集音频（面板无波形），所以默认走 Win+H
 
 ## License
 
