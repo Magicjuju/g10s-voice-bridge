@@ -4,11 +4,10 @@ $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
 $py = "python"
-if (Test-Path "D:\python\python.exe") { $py = "D:\python\python.exe" }
 
 & $py -m PyInstaller --noconfirm --clean --onefile --noconsole `
     --name G10SVoice `
-    --icon "assets\g10s.ico" `
+    --icon "$PSScriptRoot\assets\g10s.ico" `
     --collect-all hid --collect-all sounddevice `
     --distpath "dist" --workpath "build" --specpath "build" `
     "src\g10s_voice.py"
